@@ -2,7 +2,7 @@
 
   <img src="https://i.postimg.cc/SKV9rFzT/Zestymint.png" alt="ZestyMint Banner" />
 
- #  Zestymint 🍹 Brochure Website 🌟
+ #  Zestymint 🍹 Product Site 🌟
 
 <div align="center">
   <img src="https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=white" height="40" alt="React logo" style="margin-right:12px;" />
