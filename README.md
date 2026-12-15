@@ -64,7 +64,7 @@ A polished, cinematic website that
 
 ### 🛠️ Technology Used
 
-React • GSAP • Tailwind CSS • Vite • JavaScript
+React JS • GSAP • Tailwind CSS • Vite • JavaScript
 
 ---
 
